@@ -6,6 +6,11 @@
   "lineup": "Hosted this week by Chris Saxman. Hour 1 is college football for the full hour on Championship Saturday - rivalry-week fallout, the AP poll and the fifth CFP rankings, West Virginia's 5-7 finish and defensive staff purge, and the six title games still to play. Hour 2 opens with Trent Conner's fantasy five, then NFL Week 13: Thursday night in Los Angeles, the Week 12 rewind, the seeds, the board, both primetime games and the implied team totals. An optional hockey block sits at the bottom - use it if a guest falls through, skip it if they run long.",
   "lines_note": "NFL lines are DraftKings as displayed on ESPN's DraftKings-powered odds page, captured Friday, December 4, 2026 at about 10:20 AM ET; that page carries no timestamp of its own. Implied team totals are computed off that board, not published figures, and the arithmetic was verified in code. College lines are DraftKings as published by FOX Sports and ESPN, captured December 2, 2026, except the SEC title game, which is a December 4 DraftKings capture via Sports Illustrated. Every college number is tagged with its date - say \"opened at\" or \"was,\" not \"is.\" Heisman odds are FanDuel, not DraftKings. Kickoffs and networks are from nfl.com and ESPN for the NFL and FBSchedules cross-checked against Yahoo for college.",
   "verify": [
+    "CHRIS SAXMAN IS HOSTING THIS WEEK. The clock is 9:00 to 11:00 AM ET, not 8-10 - that changed December 3 and every time on this sheet is already on the 9-11 clock. Kickoff times in the body are real kickoffs and do not move with the show clock.",
+    "THE SHAPE IS WHAT JOHN DESCRIBED: Hour 1 is championship week plus CFP, Hour 2 is NFL. That is how this is built, so the host and the sheet agree.",
+    "ONE THING JOHN'S SUMMARY LEFT OUT: TRENT CONNER HAS THE FIRST FIVE MINUTES OF HOUR 2. Standing format, he is on the panel email, and he will be expecting it. Hand off at 10:00 and take it back at 10:05. If Trent is not there, skim the must-starts and the fades in two minutes and go to Topic 12.",
+    "HOCKEY IS AN OPTIONAL BLOCK AT THE BOTTOM. John offered it, so it is researched and ready, but nothing above it depends on it. Use it if a guest does not show or a segment runs short; drop it if guests run long. The block says exactly what to trim to make room.",
+    "ON GUESTS: the flexible places are the college picks (9:54-10:00), the NFL locks (10:54-11:00) and the optional hockey block - all three stretch or shrink without losing a fact. Do NOT give away last night's title-game results, the NFL board or the implied totals; those carry the numbers people tuned in for.",
     "THE FIVE FRIDAY TITLE GAMES ARE NOT IN THIS SHEET. The Big 12, Pac-12, Mountain West, Sun Belt and Conference USA championships were all played Friday night, December 4. Four of the five move the playoff field. Pull all five box scores before air.",
     "THE ENTIRE FRIDAY NFL INJURY REPORT, FOR THE SECOND STRAIGHT WEEK. As of this build nfl.com/injuries carried Out and Questionable designations for the Thursday Chiefs-Rams game ONLY; the Game Status column was blank for every player in all twelve Sunday games and the Monday game. Verified five ways, including the Bengals', Steelers' and Patriots' official reports, three of which have no Friday column at all. Say \"did not practice\" or \"limited,\" never \"questionable.\"",
     "THREE FRIDAY UPGRADES, ALL IN BENGALS-BROWNS: Joe Burrow went Limited to FULL (looks resolved), Tee Higgins went DNP to LIMITED, Harold Fannin Jr. went DNP to LIMITED. The last two are unresolved and Fannin's is a concussion.",
@@ -931,16 +936,16 @@
         },
         {
           "title": "Optional Block: Hockey (5-8 minutes, only if you want it)",
-          "time": "",
+          "time": "10:47-10:55",
           "segments": [
             {
               "id": "hockey-how-to-use",
-              "time": "",
+              "time": "10:47-10:48",
               "title": "How to make room - and what not to say",
               "items": [
                 {
                   "h": "Nothing above this depends on it, so skipping it costs nothing",
-                  "t": "If you want it, trim in this order: cut the \"also worth a mention\" list at the end of Topic 13 (saves 2-3 minutes), then cut the implied-total rundown in Topic 18 down to Detroit at the top, Miami at the bottom and the two stack games (saves 3 minutes). That is six minutes without losing a number anybody called in about. DO NOT CUT THE LOCKS OR THE CLOSE. If a guest falls through, this will stretch to ten minutes on the Capitals alone.",
+                  "t": "THIS BLOCK REPLACES PART OF TOPICS 18 AND 19 IF YOU USE IT - that is why the times overlap. Trim in this order: cut the \"also worth a mention\" list at the end of Topic 13 (saves 2-3 minutes), then cut the implied-total rundown in Topic 18 down to Detroit at the top, Miami at the bottom and the two stack games (saves 3 minutes). That is six minutes without losing a number anybody called in about. DO NOT CUT THE LOCKS OR THE CLOSE. Skip the whole block and the show still lands. If a guest falls through, it will stretch to ten minutes on the Capitals alone.",
                   "url": "",
                   "src": ""
                 },
@@ -960,7 +965,7 @@
             },
             {
               "id": "hockey-capitals",
-              "time": "",
+              "time": "10:48-10:51",
               "title": "The Capitals, because this is a Virginia audience",
               "items": [
                 {
@@ -1003,7 +1008,7 @@
             },
             {
               "id": "hockey-records",
-              "time": "",
+              "time": "10:51-10:53",
               "title": "A 40-year-old record can fall this afternoon",
               "items": [
                 {
@@ -1028,7 +1033,7 @@
             },
             {
               "id": "hockey-week-top-bottom",
-              "time": "",
+              "time": "10:53-10:55",
               "title": "The week, the top and the bottom",
               "items": [
                 {
@@ -1071,7 +1076,7 @@
             },
             {
               "id": "hockey-best-games",
-              "time": "",
+              "time": "10:55-10:55",
               "title": "Saturday's best matchups, if you need the slate",
               "items": [
                 {
@@ -1110,12 +1115,5 @@
         }
       ]
     }
-  ],
-  "host_notes": [
-    "CHRIS SAXMAN IS HOSTING THIS WEEK. The clock is 9:00 to 11:00 AM ET, not 8-10 - that changed December 3 and every time on this sheet is already on the 9-11 clock. Kickoff times in the body are real kickoffs and do not move with the show clock.",
-    "THE SHAPE IS WHAT JOHN DESCRIBED: Hour 1 is championship week plus CFP, Hour 2 is NFL. That is how this is built, so the host and the sheet agree.",
-    "ONE THING JOHN'S SUMMARY LEFT OUT: TRENT CONNER HAS THE FIRST FIVE MINUTES OF HOUR 2. Standing format, he is on the panel email, and he will be expecting it. Hand off at 10:00 and take it back at 10:05. If Trent is not there, skim the must-starts and the fades in two minutes and go to Topic 12.",
-    "HOCKEY IS AN OPTIONAL BLOCK AT THE BOTTOM. John offered it, so it is researched and ready, but nothing above it depends on it. Use it if a guest does not show or a segment runs short; drop it if guests run long. The block says exactly what to trim to make room.",
-    "ON GUESTS: the flexible places are the college picks (9:54-10:00), the NFL locks (10:54-11:00) and the optional hockey block - all three stretch or shrink without losing a fact. Do NOT give away last night's title-game results, the NFL board or the implied totals; those carry the numbers people tuned in for."
   ]
 }
