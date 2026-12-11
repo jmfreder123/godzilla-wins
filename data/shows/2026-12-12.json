@@ -1,0 +1,1257 @@
+{
+  "id": "2026-12-12",
+  "show": "Godzilla Wins",
+  "date": "Saturday, December 12, 2026",
+  "airtime": "9:00-11:00 AM ET",
+  "lineup": "Hour 1 is college football for the full hour - Army-Navy at 3:00, the twelve-team playoff bracket and tonight's Heisman; Hour 2 opens with Trent Conner's fantasy five and then runs NFL Week 14 to the close.",
+  "lines_note": "NFL numbers are DRAFTKINGS as displayed on ESPN's DraftKings-powered odds page. That page carries no timestamp of its own, and the copy served to us was a stored copy stamped Thursday Dec 10 at about 10:12 PM ET; we pulled it twice Friday morning and got the same copy both times with identical numbers on all fourteen games. Implied team totals are computed off that board - favorite is (total + spread) / 2, underdog is (total - spread) / 2 - and the arithmetic has been checked in code. They are our numbers, not published figures. Army-Navy is DraftKings as displayed on Covers' matchup page, captured Dec 10 at 15:13 UTC. CFP first-round numbers are FanDuel OPENERS published Dec 6 at 1:21 PM ET - say \"opened at,\" not \"is.\" Heisman odds are FanDuel, not DraftKings. Kickoffs and networks: nfl.com plus CBS Sports for the NFL; armynavygame.com, NCAA.com and ESPN's press release for college.",
+  "verify": [
+    "THE HOME DEPOT COLLEGE FOOTBALL AWARDS SHOW AIRED LAST NIGHT, 7-9 PM ET ON ESPN, AFTER THIS SHEET WAS BUILT. The Biletnikoff, Doak Walker, Bednarik, Butkus, Outland, Rimington, Mackey, Davey O'Brien, Thorpe, Ray Guy, Groza and Maxwell were all due on it. Pull the winners before you open the mic.",
+    "DO NOT CALL THE BUTKUS WITHOUT CHECKING. ESPN's awards page already lists Chris Cole of Georgia as the 2026 winner; Yahoo's list, published later on Dec 10, still had it TBA with five finalists. One of those pages is wrong.",
+    "THE ENTIRE FRIDAY NFL INJURY REPORT, THIRD STRAIGHT WEEK. On nfl.com/injuries the Game Status column is blank for every player in all thirteen Sunday and Monday games - and this week the injury description column is blank too. Only the Thursday game carries designations, and it is played. Corroborated three more ways: nfl.com's own Week 14 injury article covers Thursday only, Sharp Football prints \"Friday designations: Not posted,\" and PhillyVoice's Eagles-Colts report has blank Thursday and Friday columns. Say DID NOT PRACTICE or LIMITED, never QUESTIONABLE.",
+    "JAHMYR GIBBS IS THE BIGGEST OPEN QUESTION ON THE BOARD. Low ankle sprain, did not practice Wednesday, did not practice Thursday, and had not practiced all week as of Friday afternoon. Campbell said he could sit without at least a limited practice. Detroit is -9.5 with a 53.5, the highest total on the board, and three record chases ride on him. Sione Vaki starts if he is out; Isiah Pacheco could be activated off IR.",
+    "QUINSHON JUDKINS IS IN CONCUSSION PROTOCOL AND HAS NOT CLEARED. Three missed practices. Monken: he \"hasn't cleared yet.\" It decides Judkins, Dylan Sampson and Raheim Sanders.",
+    "PHILADELPHIA'S STARTING QUARTERBACK IS DISPUTED THREE WAYS. ESPN (Dec 11) points to Joe Milton III; Yahoo and NBC (Dec 8) say Tanner McKee; PhillyVoice (Dec 9) says McKee took over and was then replaced by Milton and names nobody for this week. Both practiced in full Wednesday. Do not state the Eagles' starter as fact.",
+    "DO NOT SAY JALEN HURTS IS RETURNING TO PRACTICE. ESPN's Dec 11 preview says he is; Yahoo, NBC and PhillyVoice all say he is on IR with blood clots in his lungs and his season is over. Two to one against ESPN.",
+    "JACKSONVILLE'S MONDAY NIGHT STARTER IS NOT NAMED BY ANY SOURCE WE FOUND. Trevor Lawrence took the Week 13 snaps and threw three interceptions at Chicago. That is an assumption, not a fact.",
+    "MIAMI'S STARTER IS UNSETTLED IN ESPN'S OWN WRITE-UP: Malik Willis back from injury but not a lock, Kyle McCord the alternative. Willis was limited Wednesday.",
+    "THE MICHIGAN HIRE IS REPORTED, NOT OFFICIAL, AND TWO OUTLETS DISAGREE. The Athletic (Dec 10) says Michigan is \"finalizing an agreement\" with Wake Forest's Jake Dickert; CBS Sports' home page states it as done; ESPN's carousel tracker lists no Michigan hire at all. Confirm this morning. Not in doubt: Dickert plans to coach Wake Forest through the playoff.",
+    "THE ARMY-NAVY LINE IS NOT AGREED. DraftKings via Covers has Navy -2.5 with a 36.5, and that is the number on this sheet. One other site has Navy -1.5 with a 37.5. Re-pull DraftKings before giving out a side on the only game of the day.",
+    "INDIANA AT BYU IS INDIANA -2.5, AND THE NUMBER THAT CONTRADICTS IT IS NOT A SPORTSBOOK. FanDuel, DraftKings and ESPN's betting desk all have Indiana -2.5, which makes BYU the first home underdog of the twelve-team playoff era. Covers' CFP page shows BYU -1.5, but those prices are attributed to Kalshi, a prediction market.",
+    "DO NOT STATE A WIN-LOSS RECORD FOR BOISE STATE. It is the No. 12 seed and was 21st in the final AP poll, and not one page we read printed its record.",
+    "DO NOT READ THE JUSTIN JEFFERSON RECORD CLAIM. nfl.com calls his 219 yards against Carolina a single-game franchise record \"shared with his own 224-yard game.\" 219 cannot tie 224.",
+    "ESPN CONTRADICTS ITSELF ON FOUR LINES, SAME DAY. Its DraftKings odds board: Seahawks -8.5, Eagles -3, Raiders -3, Bills-Packers total 50.5. Its own Week 14 preview: Seahawks -7.5, Eagles -2.5, Raiders -2.5, total 49.5. This sheet uses the odds board throughout.",
+    "DO NOT DO A \"BIGGEST LINE MOVE OF THE WEEK\" ON TITANS-LIONS. Borgata's opener via VegasInsider was a total of 55, essentially flat to today's 53.5. ESPN's Dec 8 article says the opener was 47.5 and calls the move to 54.5 the week's biggest. A seven-and-a-half point swing versus nothing, on the same game.",
+    "NOBODY HAS CLINCHED ANYTHING AND THERE IS NO OFFICIAL CLINCHED LIST. The league's clinching-scenarios page names no clinched team - only three forward-looking scenarios. The cleanest way to say it on air: there is not one x, y or z marker on nfl.com's own standings page this morning.",
+    "THE ELIMINATION LABELS ARE NBC'S, NOT THE LEAGUE'S. Tennessee, the Chargers, Miami and Arizona carry NBC's \"mathematically eliminated\" label. NBC describes the Colts, Eagles, Falcons and Saints as out of contention WITHOUT applying that label. Do not call those four eliminated.",
+    "TWO NFL.COM PAGES CANNOT BE DATED AT ALL. The \"Published\" field renders as \"Loading...\" on both the Week 14 injury report and the clinching-scenarios page. That matters most on the clinching page, because it is the page telling the audience nobody has clinched.",
+    "JAXON SMITH-NJIGBA IS AT 1,377 YARDS, NOT 1,345. ESPN's player page serves 1,345 with a game log ending Nov 29 and the Dec 7 Cowboys game listed as upcoming - a stale page, and 1,345 is the figure this show used last week. The 2,000-yard pace arithmetic on this sheet is ours, and he is now behind the pace.",
+    "THE TRANSFER PORTAL IS NOT OPEN. It opens Jan 4, 2027 - triple-sourced. Everything now is players announcing intent. And the early signing period is already over: it ran Dec 2-4; next signing day is Feb 3.",
+    "NAVY'S JACKSON GUTIERREZ - DO NOT GIVE HIM A POSITION. Yahoo and SB Nation call him a running back; CBS and Field Level Media call him a quarterback and credit him with ten touchdown passes. Say \"Navy's leading rusher.\"",
+    "TWO SMALL SCHEDULE CONFLICTS. The FCS quarterfinal at Stephen F. Austin: ESPN's press release says 3:00, NCAA.com says 4:00 - this sheet uses ESPN's, it is ESPN's window. And ESPN's odds board renders Steelers-Jaguars in a Sunday 8:15 slot; nfl.com, CBS, ESPN's own preview and Awful Announcing all say Monday 8:15. It is Monday.",
+    "SHARP FOOTBALL'S INJURY PAGE HAS ONLY 26 OF 32 TEAM TABLES. Missing Denver, Seattle, Arizona, Dallas, Jacksonville and Pittsburgh. If practice status for a Steelers or Jaguars player is not there, that is a missing table, not a healthy player.",
+    "TWO FANTASY RECOMMENDATIONS IN PRINT THIS WEEK ARE DEAD OR IMPOSSIBLE. Two outlets still rank the MINNESOTA defense second and third among streamers - Minnesota played Thursday, and one of those pages says \"updated December 10.\" And one outlet listed BRANDON AIYUK as a Week 14 streamer: he is a practice-squad player who has not been elevated in three weeks. Same error class as the Gainwell item two weeks ago.",
+    "TYRONE TRACY JR. IS ON INJURED RESERVE with his own hamstring - not Skattebo's calf - was not activated for the Dallas game, and cannot be started. DALLAS GOEDERT IS STILL NOT PRACTICING. If a column ranks either man, that column is broken.",
+    "CAM WARD'S ROSTERSHIP IS A THREE-WAY CONTRADICTION: 41.1 percent converted-ESPN, 56 percent, and \"just under 60 percent\" on an ESPN basis, from three outlets. Say \"roughly forty to sixty depending on who you ask,\" or give no number.",
+    "CARNELL TATE WAS LISTED QUESTIONABLE WITH A SHOULDER AND NECK AS OF DEC 8, days after his record game. Check him before talking about Tennessee at Detroit.",
+    "MIKE McCARTHY IS PITTSBURGH'S HEAD COACH. Third week running this has needed saying. Tomlin is an NBC analyst.",
+    "STALE OR BROKEN PAGES CAUGHT, DO NOT USE: a CBS Sports \"AP Top 25 poll: Georgia finishes No. 1\" article that looks exactly like this week's story and is FROM JANUARY 2023, with TCU and Michigan in it. Wikipedia's \"2026-27 College Football Playoff\" page served as a pre-bracket copy with no team names in the first-round table and a citation retrieval date of November 2025; its Celebration Bowl and Biletnikoff pages are blank templates and 2025 tables. VegasInsider's Heisman page carries three different \"last updated\" dates and a stale DraftKings column showing no price for Jeremiah Smith at all. ESPN's awards landing page has the Home Depot show on the wrong day. ESPN's UK scoreboard shifts every Week 13 date forward a day. RotoBaller's FAAB column renders no article text and has no publication date. A Forbes fantasy column published Friday morning has at least four factual errors, including calling Andy Dalton a Brown.",
+    "BLOCKED OR PAYWALLED, so nothing from them is here: collegefootballplayoff.com's own bracket page, FantasyPoints, Footballguys past one entry, and two nfl.com and ESPN URLs that needed an approval nobody was there to give. The bracket on this sheet is NCAA.com and CBS Sports, which agree on every seed, site, time and network."
+  ],
+  "hours": [
+    {
+      "title": "Hour 1",
+      "subtitle": "College football, the full hour - Army-Navy, the bracket and the Heisman (9:00-10:00)",
+      "blocks": [
+        {
+          "title": "Block 1: Championship week, the final poll and the bracket",
+          "time": "9:00-9:15",
+          "segments": [
+            {
+              "id": "cfb-title-games",
+              "time": "9:00-9:06",
+              "title": "Topic 1. The ten title games, fast",
+              "items": [
+                {
+                  "h": "Georgia 34, Texas 17 locked the No. 1 overall seed",
+                  "t": "The SEC title game in Atlanta, and Georgia's third straight conference championship. It is the result that put Georgia at the top of the bracket.",
+                  "url": "https://sports.yahoo.com/college-football/live/college-football-conference-championship-scores-live-updates-miami-vs-wake-forest-texas-vs-georgia-and-more-152347502.html",
+                  "src": "Yahoo Sports"
+                },
+                {
+                  "h": "Wake Forest 34, Miami 31 - and Miami lost it on a fake",
+                  "t": "The ACC title game. Miami lost after a fourth-quarter fake field goal backfired. Wake Forest jumped three spots to fourth in the final AP poll.",
+                  "url": "https://sports.yahoo.com/college-football/live/college-football-conference-championship-scores-live-updates-miami-vs-wake-forest-texas-vs-georgia-and-more-152347502.html",
+                  "src": "Yahoo Sports"
+                },
+                {
+                  "h": "Indiana 31, UCLA 21, and UCLA started the season 10-0",
+                  "t": "Indiana's second straight Big Ten title and a playoff spot. UCLA lost its last three and missed the field entirely. The cruelest line on the sheet.",
+                  "url": "https://sports.yahoo.com/college-football/live/college-football-conference-championship-scores-live-updates-miami-vs-wake-forest-texas-vs-georgia-and-more-152347502.html",
+                  "src": "Yahoo Sports"
+                },
+                {
+                  "h": "Utah 34, Texas Tech 33 in the final Big 12 Championship Game ever",
+                  "t": "Utah rallied to win it and finished 13-0. It was the last edition of that game.",
+                  "url": "https://www.si.com/college/texas-tech/football/texas-tech-collapses-late-falls-to-utah-in-final-edition-of-big-12-championship-game",
+                  "src": "Sports Illustrated"
+                },
+                {
+                  "h": "UTSA 39, North Texas 38 in overtime, won on a two-point conversion",
+                  "t": "The best finish of the weekend: UTSA scored in overtime and went for two - Owen McCown to Mekhi Anderson - for the American title.",
+                  "url": "https://sports.yahoo.com/college-football/live/college-football-conference-championship-scores-live-updates-miami-vs-wake-forest-texas-vs-georgia-and-more-152347502.html",
+                  "src": "Yahoo Sports"
+                },
+                {
+                  "h": "Boise State 28, San Diego State 17 locked the Group of Six bid",
+                  "t": "The Pac-12 title game, and Boise State avenged a regular-season home loss to the same San Diego State team to take the No. 12 seed.",
+                  "url": "https://www.espn.com/college-football/game/_/gameId/401869542/san-diego-st-boise-st",
+                  "src": "ESPN"
+                },
+                {
+                  "h": "New Mexico 30, North Dakota State 27 after a missed field goal",
+                  "t": "The Mountain West title went to New Mexico when NDSU missed late. New Mexico finished 25th in the final AP poll.",
+                  "url": "https://www.washingtonpost.com/sports/colleges/2026/12/05/north-dakota-state-new-mexico-score/3c53cd4c-f077-11f1-9a60-dca748881cec_story.html",
+                  "src": "Washington Post"
+                },
+                {
+                  "h": "Toledo 17, Buffalo 16 for the MAC; Jacksonville State 20, Liberty 17 in Conference USA",
+                  "t": "Toledo won a one-point MAC title game at Ford Field. Jacksonville State rallied on a late field goal in Lynchburg to beat then-22nd Liberty.",
+                  "url": "https://www.espn.com/college-football/game/_/gameId/401869535/jax-state-liberty",
+                  "src": "ESPN"
+                },
+                {
+                  "h": "Georgia Southern 41, Louisiana Tech 17 - and this is the color item",
+                  "t": "A Sun Belt title game record 518 total yards. Linebacker MJ Stroud became the first defensive player ever named MVP of the game, on a 47-yard pick-six, the longest in its history. Max Johnson threw for 309 and two. Note: the conference's own release spells its record-setting receiver's first name two different ways in the same document - say \"the Georgia Southern receiver\" or check it.",
+                  "url": "https://sunbeltsports.org/news/2026/12/5/georgia-southern-topples-louisiana-tech-in-2026-sun-belt-football-championship-game.aspx",
+                  "src": "Sun Belt Conference"
+                }
+              ]
+            },
+            {
+              "id": "cfb-final-ap",
+              "time": "9:06-9:11",
+              "title": "Topic 2. The final AP poll, and where the voters and the committee split",
+              "items": [
+                {
+                  "h": "The final AP top ten, out Sunday Dec 6",
+                  "t": "1 Georgia 12-1 with 57 first-place votes, 2 Utah 13-0 with nine, 3 Notre Dame 11-1, 4 Wake Forest 12-1, 5 Texas 10-3, 6 Miami 11-2, 7 Tennessee 10-2, 8 Indiana 11-2, 9 Texas Tech 11-2, 10 BYU 10-2. Two outlets, identical order.",
+                  "url": "https://www.cbssports.com/college-football/news/rankings-ap-top-25-poll-wake-forest-miami/",
+                  "src": "CBS Sports"
+                },
+                {
+                  "h": "Then Iowa, USC, Alabama, Arizona, UCLA and on down",
+                  "t": "11 Iowa 10-2, 12 USC 9-3, 13 Alabama 9-3, 14 Arizona 9-3, 15 UCLA 10-3, 16 Houston 9-3, 17 Oklahoma 8-4, 18 Florida 8-4, 19 Washington 8-4, 20 Oregon 8-4, 21 Boise State, 22 Ohio State 8-4, 23 Auburn 8-4, 24 Ole Miss 8-4, 25 New Mexico. Records are the CFP's final figures - say \"per the final CFP rankings,\" because the AP pages we could read did not print them.",
+                  "url": "https://www.ncaa.com/news/football/article/2026-12-06/georgia-utah-notre-dame-and-wake-forest-lead-final-college-football-playoff-rankings",
+                  "src": "NCAA.com"
+                },
+                {
+                  "h": "THE SEGMENT: the AP and the committee agree one through five and then scramble exactly the four host teams",
+                  "t": "AP has Miami 6, Tennessee 7, Indiana 8, Texas Tech 9, BYU 10. The committee has Tennessee 6, Miami 7, BYU 8, Indiana 9, Texas Tech 10. Same five teams, different order - and the committee's order decided who flies to Provo and who stays home.",
+                  "url": "https://www.ncaa.com/news/football/article/2026-12-06/georgia-utah-notre-dame-and-wake-forest-lead-final-college-football-playoff-rankings",
+                  "src": "NCAA.com"
+                },
+                {
+                  "h": "The Group of Six oddity is back in a new form",
+                  "t": "New Mexico at 25th is the highest-ranked Group of Six team in the AP poll, and Boise State, 21st, got the playoff bid as Pac-12 champion. The bid follows the championship, not the ranking. Say it before somebody calls.",
+                  "url": "https://www.cbssports.com/college-football/news/rankings-ap-top-25-poll-wake-forest-miami/",
+                  "src": "CBS Sports"
+                },
+                {
+                  "h": "Others receiving votes",
+                  "t": "Kentucky 117, UTSA 60, Toledo 35, Jacksonville State and Liberty 10 each, Louisville 8, Wisconsin 6, Oklahoma State 5, North Dakota State 3, Georgia Southern 2, Missouri 2.",
+                  "url": "https://sports.yahoo.com/college-football/articles/college-football-rankings-2026-ap-163827937.html",
+                  "src": "Yahoo Sports"
+                }
+              ]
+            },
+            {
+              "id": "cfb-bracket",
+              "time": "9:11-9:15",
+              "title": "Topic 3. The bracket, and three historic betting numbers",
+              "items": [
+                {
+                  "h": "The byes: Georgia, Utah, Notre Dame, Wake Forest",
+                  "t": "Seeds 5-12: 5 Texas 10-3, 6 Tennessee 10-2, 7 Miami 11-2, 8 BYU 10-2, 9 Indiana 11-2, 10 Texas Tech 11-2, 11 Iowa 10-2, 12 Boise State - no record, see the verify list. NCAA.com and CBS Sports agree on every seed, site, time and network.",
+                  "url": "https://www.ncaa.com/news/football/article/2026-12-06/georgia-utah-notre-dame-and-wake-forest-lead-final-college-football-playoff-rankings",
+                  "src": "NCAA.com"
+                },
+                {
+                  "h": "First round, all at campus sites",
+                  "t": "Friday Dec 18, 8:00 on ESPN: No. 9 Indiana at No. 8 BYU in Provo. Saturday Dec 19: No. 11 Iowa at No. 6 Tennessee, noon, ABC and ESPN, Neyland. No. 12 Boise State at No. 5 Texas, 3:30, TNT, truTV and HBO Max, Austin. No. 10 Texas Tech at No. 7 Miami, 7:30, same TNT group, Hard Rock.",
+                  "url": "https://www.ncaa.com/news/football/article/2026-12-06/2026-27-college-football-playoff-schedule-dates-tv-channel-sites",
+                  "src": "NCAA.com"
+                },
+                {
+                  "h": "Quarterfinals, and every New Year's Six bowl is a playoff game this year",
+                  "t": "Fiesta, Wed Dec 30 at 7:30 - Utah waits. Cotton, Fri Jan 1 at noon - Notre Dame. Peach, Jan 1 at 4:00 - Georgia. Rose, Jan 1 at 8:00 - Wake Forest. Semifinals are the Orange on Jan 14 and the Sugar on Jan 15. Title game Monday Jan 25 in Las Vegas on ABC.",
+                  "url": "https://www.cbssports.com/college-football/news/college-football-playoff-live-updates-rankings-bracket-2026-bowl-games/live/",
+                  "src": "CBS Sports"
+                },
+                {
+                  "h": "Texas opened -20.5 over Boise State: the largest spread in playoff history",
+                  "t": "ESPN's desk had it at -21. Either way it passes Oregon's -20.5 over James Madison last year. FanDuel openers published Dec 6 - say \"opened at.\"",
+                  "url": "https://www.espn.com/sports-betting/story/_/id/50706569/byu-opens-first-cfp-home-underdog-sportsbooks",
+                  "src": "ESPN"
+                },
+                {
+                  "h": "Miami-Texas Tech opened with a 63.5 total, the highest playoff total since 2020",
+                  "t": "ESPN had it at 64.5. Circa had Texas Tech +7 bet down to 6.5, so the money has been on the dog.",
+                  "url": "https://www.espn.com/sports-betting/story/_/id/50706569/byu-opens-first-cfp-home-underdog-sportsbooks",
+                  "src": "ESPN"
+                },
+                {
+                  "h": "Iowa-Tennessee at 37.5 is the lowest total of any CFP game ever",
+                  "t": "A twenty-six-point swing in totals between the Miami game and this one on the same Saturday.",
+                  "url": "https://www.espn.com/sports-betting/story/_/id/50706569/byu-opens-first-cfp-home-underdog-sportsbooks",
+                  "src": "ESPN"
+                },
+                {
+                  "h": "And the best one: BYU is the first home underdog of the twelve-team playoff era",
+                  "t": "Indiana opened -2.5 in Provo. The Big Ten champion is a road favorite. See the verify list before reading a BYU number off anywhere else.",
+                  "url": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-odds-spreads-first-round-games/",
+                  "src": "CBS Sports"
+                },
+                {
+                  "h": "Panel question for the break",
+                  "t": "The Big Ten champion is seeded ninth and has to get on a plane. Utah is 13-0, the last unbeaten team in FBS, and sits on a bye until Dec 30.",
+                  "url": "",
+                  "src": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Block 2: West Virginia - a new coordinator and a roster to rebuild",
+          "time": "9:15-9:30",
+          "segments": [
+            {
+              "id": "wvu-brock",
+              "time": "9:15-9:21",
+              "title": "Topic 4. Matt Brock is the defensive coordinator, hired Thursday",
+              "items": [
+                {
+                  "h": "West Virginia announced Matt Brock as defensive coordinator on Thursday Dec 10",
+                  "t": "It is on WVU's own site with a 3:35 PM timestamp, so it is the school, not a report. On3 and WDTV carried it too.",
+                  "url": "https://wvusports.com/news/2026/12/10/football-rodriguez-announces-brock-as-defensive-coordinator",
+                  "src": "WVU Athletics"
+                },
+                {
+                  "h": "Who he is: Mississippi State this season, UConn before that",
+                  "t": "Co-defensive coordinator and linebackers coach at Mississippi State in 2026, and MSU's coordinator starting in 2023. He ran the defense at UConn in 2024 and 2025, where he installed a 3-3-5. Earlier: Washington State, Bowling Green, Texas Tech. Played linebacker at Baker University.",
+                  "url": "https://www.on3.com/sites/wv-sports/news/west-virginia-officially-hires-matt-brock-as-defensive-coordinator/",
+                  "src": "On3"
+                },
+                {
+                  "h": "Rodriguez in the release",
+                  "t": "Brock \"brings years of defensive experience as a coordinator and play-caller to the WVU program.\"",
+                  "url": "https://wvusports.com/news/2026/12/10/football-rodriguez-announces-brock-as-defensive-coordinator",
+                  "src": "WVU Athletics"
+                },
+                {
+                  "h": "The number that explains why there was a job to fill",
+                  "t": "WVU's defense finished second-worst in FBS. The season ended 52-28 at Utah, in a game where Utah led 38-0.",
+                  "url": "https://www.dominionpost.com/2026/12/08/rich-rodriguez-turns-attention-to-retention-attacking-the-transfer-portal-in-coming-weeks-for-wvu-football",
+                  "src": "The Dominion Post"
+                },
+                {
+                  "h": "The rest of the defensive staff has not been announced",
+                  "t": "Rodriguez said Dec 2 he wanted a coordinator inside a week - he got that - and the rest of the defensive staff shortly after, with everything in place before the portal opens Jan 4.",
+                  "url": "https://wvsportsnow.com/rich-rodriguez-reveals-info-about-dc-search-candidly-talks-zac-alley/",
+                  "src": "WV Sports Now"
+                },
+                {
+                  "h": "And the Zac Alley quote is the whole situation in one sentence",
+                  "t": "Rodriguez said he considered waiting until after signing day to fire Alley and the other defensive coaches, and was confident most commits would sign anyway. A few recruits did reopen their recruitments. He said the defense \"let down the offense and cost the team several wins\" - and he still said Alley is \"a really good football coach.\"",
+                  "url": "https://wvsportsnow.com/rich-rodriguez-reveals-info-about-dc-search-candidly-talks-zac-alley/",
+                  "src": "WV Sports Now"
+                }
+              ]
+            },
+            {
+              "id": "wvu-roster",
+              "time": "9:21-9:26",
+              "title": "Topic 5. Eighteen out, twenty to thirty in, and a class already signed",
+              "items": [
+                {
+                  "h": "Eighteen WVU players plan to enter the portal and thirteen of them are on defense",
+                  "t": "Rodriguez expects to add roughly twenty to thirty, more than he originally planned: \"There's not a position that we're not going to look at in the portal.\"",
+                  "url": "https://www.dominionpost.com/2026/12/08/rich-rodriguez-turns-attention-to-retention-attacking-the-transfer-portal-in-coming-weeks-for-wvu-football",
+                  "src": "The Dominion Post"
+                },
+                {
+                  "h": "And the line that will get a reaction: he says he will not overpay",
+                  "t": "\"If they haven't quite earned it, I have a hard time going there,\" and it will not be \"nearly what it was the last two years.\" Read it straight and let the panel argue whether that is discipline or a disadvantage.",
+                  "url": "https://www.dominionpost.com/2026/12/08/rich-rodriguez-turns-attention-to-retention-attacking-the-transfer-portal-in-coming-weeks-for-wvu-football",
+                  "src": "The Dominion Post"
+                },
+                {
+                  "h": "Retention talks started at the Oct 31 bye",
+                  "t": "He wants them finished before the semester ends: \"We're doing them now, so we're trying to finalize that part.\"",
+                  "url": "https://www.dominionpost.com/2026/12/08/rich-rodriguez-turns-attention-to-retention-attacking-the-transfer-portal-in-coming-weeks-for-wvu-football",
+                  "src": "The Dominion Post"
+                },
+                {
+                  "h": "The names: Cam Cook to the draft, Michael Hawkins Jr. undecided",
+                  "t": "Running back Cam Cook declared for the NFL Draft. Quarterback Michael Hawkins Jr. has not decided on 2027 - that is the one to watch. Offensive lineman Amare \"Bubba\" Grayson signed.",
+                  "url": "https://www.dominionpost.com/2026/12/08/rich-rodriguez-turns-attention-to-retention-attacking-the-transfer-portal-in-coming-weeks-for-wvu-football",
+                  "src": "The Dominion Post"
+                },
+                {
+                  "h": "Twenty-four signees on Dec 2 - thirteen offense, eight defense, three special teams",
+                  "t": "The headliners: four-star offensive lineman Ethan Lawson out of Rye Cove, Virginia; offensive lineman Neal Roberts, a late flip from North Carolina; and cornerback Micah Fleming, who flipped from Baylor after its coaching change. Quarterback Andre Phillip II from Klein Oak in Texas, running back Lee Prince Jr. from Miami Carol City. The specialists came from Ireland and Australia.",
+                  "url": "https://wvusports.com/news/2026/12/3/football-mountaineers-land-24-prospects-on-wednesday",
+                  "src": "WVU Athletics"
+                },
+                {
+                  "h": "Rodriguez on the class",
+                  "t": "\"We have needs everywhere, but defense, obviously, there are places that we needed to address.\" No class ranking in the release.",
+                  "url": "https://wvusports.com/news/2026/12/3/football-mountaineers-land-24-prospects-on-wednesday",
+                  "src": "WVU Athletics"
+                }
+              ]
+            },
+            {
+              "id": "wvu-panel",
+              "time": "9:26-9:30",
+              "title": "Topic 6. The panel question, and the tease",
+              "items": [
+                {
+                  "h": "His job is not in question as far as we can tell - and say it that way",
+                  "t": "Nothing we found suggests otherwise: he is hiring staff, holding retention meetings and planning a twenty-to-thirty-man portal class, which is the behavior of a coach who is staying. One aggregator headline claims he \"fended off SEC poaching\" of his players; we could not verify that against any primary source, so do not repeat it.",
+                  "url": "",
+                  "src": ""
+                },
+                {
+                  "h": "THE QUESTION FOR THE PANEL",
+                  "t": "Three straight losing seasons, the second-worst defense in FBS, thirteen defensive players headed out the door, and a coordinator whose last two defenses were at UConn. Is that a fix or a holding action?",
+                  "url": "",
+                  "src": ""
+                },
+                {
+                  "h": "Tease",
+                  "t": "Army-Navy at 3:00 and the Heisman at 7:00.",
+                  "url": "",
+                  "src": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Block 3: Today's board, the picks and the Heisman",
+          "time": "9:30-10:00",
+          "segments": [
+            {
+              "id": "army-navy",
+              "time": "9:30-9:38",
+              "title": "Topic 7. Army-Navy, 3:00 on CBS - the only FBS game left",
+              "items": [
+                {
+                  "h": "The 127th meeting, 3:00 ET on CBS at MetLife Stadium",
+                  "t": "East Rutherford, New Jersey. Paramount+ streams it; Westwood One has the radio.",
+                  "url": "https://armynavygame.com/news/2026/12/07/how-to-follow-the-127th-army-navy-game-presented-by-usaa",
+                  "src": "armynavygame.com"
+                },
+                {
+                  "h": "Army 6-5, Navy 5-6, and Navy leads the series 64-55-7",
+                  "t": "Navy has won two straight and would get three in a row over Army for the first time since 2016. Navy last won at MetLife 17-13 in 2021.",
+                  "url": "https://sports.yahoo.com/college-football/articles/2026-army-navy-game-preview-120000172.html",
+                  "src": "Yahoo Sports"
+                },
+                {
+                  "h": "The line: Navy -2.5 with a 36.5",
+                  "t": "DraftKings as displayed on Covers' matchup page, captured Dec 10 at 15:13 UTC. See the verify list - another site has Navy -1.5 with a 37.5, and this is the one game all day where the number matters.",
+                  "url": "https://www.covers.com/sport/football/ncaaf/matchup/379179/picks",
+                  "src": "Covers"
+                },
+                {
+                  "h": "BE PRECISE ON THE STAKES: the Commander-in-Chief's Trophy is NOT on the line",
+                  "t": "Air Force already won it. Army is already bowl eligible and plays Virginia Tech in the Military Bowl on Dec 28. Navy is playing to get to .500 at 6-6. Whether a 6-6 Navy actually lands a bowl bid is not addressed by anything we read - do not promise it.",
+                  "url": "https://sports.yahoo.com/college-football/articles/2026-army-navy-game-preview-120000172.html",
+                  "src": "Yahoo Sports"
+                },
+                {
+                  "h": "Navy's Jackson Gutierrez can win the national rushing title this afternoon",
+                  "t": "1,571 rushing yards, 23 rushing touchdowns, 10 touchdown passes. He is second nationally in rushing and needs 144 yards today to pass Iowa State's Aiden Flora for the national rushing title. Do not give him a position - see the verify list.",
+                  "url": "https://www.cbssports.com/college-football/news/army-and-navy-clash-for-pride-and-tradition-in-127th-rivalry-game/",
+                  "src": "CBS Sports"
+                },
+                {
+                  "h": "Army's side, and a number worth saying",
+                  "t": "Cale Hellums at 1,071 rushing yards and 20 rushing touchdowns, fullback Godspower Nwawuihe at 675. Army's rush offense is second in all of FBS at 311.5 yards a game. Army is without defensive back and co-captain Stephen Nnadozie, right leg.",
+                  "url": "https://www.cbssports.com/college-football/news/army-and-navy-clash-for-pride-and-tradition-in-127th-rivalry-game/",
+                  "src": "CBS Sports"
+                },
+                {
+                  "h": "A 36.5 total with two teams that run it every snap is the bet of the day",
+                  "t": "Take a side.",
+                  "url": "",
+                  "src": ""
+                },
+                {
+                  "h": "AND CLOSE ON THE DATE: this is the last Army-Navy on the second Saturday in December",
+                  "t": "The date has not moved since 2009. With the playoff going to twenty-four teams in 2027, the first round takes this weekend and the game moves to the first Saturday of December. There is also a presidential order calling for an exclusive broadcast window. Both coaches shrugged - Navy's Newberry: \"I don't think the tradition ever changes.\" Army's Monken: \"I don't think it matters when or where it's played.\"",
+                  "url": "https://www.theticket.com/2026/12/09/timeless-army-navy-rivalry-owns-second-saturday-in-december-one-last-time/",
+                  "src": "The Ticket"
+                }
+              ]
+            },
+            {
+              "id": "today-rest",
+              "time": "9:38-9:43",
+              "title": "Topic 8. The rest of today, and there is more of it than you think",
+              "items": [
+                {
+                  "h": "The Celebration Bowl, noon on ABC - and it is a rematch of a four-overtime game",
+                  "t": "South Carolina State, 10-2 and 5-0 in the MEAC, against Prairie View A&M, 8-5 and 6-2 in the SWAC, at Mercedes-Benz Stadium. SC State won last year's 40-38 in four overtimes. SC State is undefeated in MEAC play three years running and can repeat; Prairie View would be the seventh different program to win it. Both teams have new starting quarterbacks and lost their top receivers. No betting line available - we looked.",
+                  "url": "https://www.ncaa.com/news/football/article/2026-12-07/6-things-know-about-2026-celebration-bowl",
+                  "src": "NCAA.com"
+                },
+                {
+                  "h": "The FCS quarterfinals are on ESPN all day",
+                  "t": "Youngstown State at South Dakota State, noon, ESPN. Austin Peay at Stephen F. Austin, 3:00, ESPN+ - see the verify list on that time. South Dakota at Tarleton State, 7:45, ESPN. Mercer at top-seeded Montana State was last night. Semifinals Saturday Dec 19; title game Monday Jan 11 in Nashville.",
+                  "url": "https://espnpressroom.com/press-release/ncaa-postseason-action-and-awards-shows-converge-in-a-packed-weekend-on-espn-networks/",
+                  "src": "ESPN Press Room"
+                },
+                {
+                  "h": "Also on ESPN+ today: Division II semifinals and four Division III quarterfinals",
+                  "t": "UNC Pembroke at Ferris State at noon, Harding at Slippery Rock at 3:30.",
+                  "url": "https://espnpressroom.com/press-release/ncaa-postseason-action-and-awards-shows-converge-in-a-packed-weekend-on-espn-networks/",
+                  "src": "ESPN Press Room"
+                },
+                {
+                  "h": "The bowl card starts Tuesday, not today",
+                  "t": "Salute to Veterans, Kennesaw State-Tulsa, Tuesday 5:30. The Frisco Football Classic, North Texas-Buffalo, Tuesday 9:00. San Juan Bowl Wednesday.",
+                  "url": "https://www.ncaa.com/news/football/article/2026-12-06/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+                  "src": "NCAA.com"
+                },
+                {
+                  "h": "And Friday the 18th is the big one outside the playoff",
+                  "t": "The Gasparilla Bowl at 2:30 is Alabama - 13th in the final CFP rankings, 9-3, and left out of the playoff - against Cincinnati. That is a talking point by itself.",
+                  "url": "https://www.ncaa.com/news/football/article/2026-12-06/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+                  "src": "NCAA.com"
+                },
+                {
+                  "h": "Nothing on Sunday",
+                  "t": "No FBS games tomorrow.",
+                  "url": "https://www.ncaa.com/news/football/article/2026-12-06/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times",
+                  "src": "NCAA.com"
+                }
+              ]
+            },
+            {
+              "id": "cfp-picks",
+              "time": "9:43-9:51",
+              "title": "Topic 9. The playoff picks, a week early",
+              "items": [
+                {
+                  "h": "THE FRAMING: the card today is one game, so the picks segment is the bracket",
+                  "t": "One play and one sentence from each panelist. Name the book and the date on every number - these are FanDuel openers from Dec 6. Say \"opened at.\"",
+                  "url": "",
+                  "src": ""
+                },
+                {
+                  "h": "Indiana -2.5 at BYU, total 42.5, Friday the 18th",
+                  "t": "The Big Ten champion is a road favorite by two and a half in Provo, and BYU is the first home dog in the history of this format. Take a side on that and you have done something.",
+                  "url": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-odds-spreads-first-round-games/",
+                  "src": "CBS Sports"
+                },
+                {
+                  "h": "Texas -20.5 over Boise State, total 51.5",
+                  "t": "The biggest spread in playoff history. The question is not who wins, it is whether anybody can lay twenty in a playoff game.",
+                  "url": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-odds-spreads-first-round-games/",
+                  "src": "CBS Sports"
+                },
+                {
+                  "h": "Miami -6.5 over Texas Tech, total 63.5",
+                  "t": "ESPN had the total at 64.5 - the highest playoff total since 2020. Circa had Texas Tech +7 bet down to 6.5, so the money has been on the dog.",
+                  "url": "https://www.espn.com/sports-betting/story/_/id/50706569/byu-opens-first-cfp-home-underdog-sportsbooks",
+                  "src": "ESPN"
+                },
+                {
+                  "h": "Tennessee -6.5 over Iowa, total 37.5",
+                  "t": "The lowest total of any playoff game ever played.",
+                  "url": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-odds-spreads-first-round-games/",
+                  "src": "CBS Sports"
+                },
+                {
+                  "h": "And the two angles worth more than a spread",
+                  "t": "Utah is 13-0, the last unbeaten team in FBS, and is sitting on a bye until Dec 30. Alabama at 9-3 and UCLA, which started 10-0, are both watching from home.",
+                  "url": "https://sports.yahoo.com/college-football/articles/utahs-morgan-scalley-earns-national-044929582.html",
+                  "src": "Yahoo Sports"
+                }
+              ]
+            },
+            {
+              "id": "heisman",
+              "time": "9:51-9:56",
+              "title": "Topic 10. The Heisman, tonight at 7:00 on ABC",
+              "items": [
+                {
+                  "h": "Tonight, 7:00 ET on ABC, from the Appel Room at Jazz at Lincoln Center",
+                  "t": "The 92nd presentation. Chris Fowler hosts for his 33rd year with Holly Rowe, Marty Smith and past winners Desmond Howard, Tim Tebow and Andre Ware. A live SportsCenter leads in at 6:00 - and there is a 7:00 AM SportsCenter this morning with finalist interviews, which airs before we do.",
+                  "url": "https://espnpressroom.com/press-release/ncaa-postseason-action-and-awards-shows-converge-in-a-packed-weekend-on-espn-networks/",
+                  "src": "ESPN Press Room"
+                },
+                {
+                  "h": "Jeremiah Smith, Ohio State receiver: 1,572 yards and 20 touchdown catches",
+                  "t": "He led the nation in receiving yards, had 94 catches, and his 20 receiving touchdowns are an Ohio State and Big Ten single-season record. He led the Big Ten in all five receiving categories.",
+                  "url": "https://ohiostatebuckeyes.com/news/2026/12/7/football-smith-named-finalist-for-heisman-trophy",
+                  "src": "Ohio State Athletics"
+                },
+                {
+                  "h": "Darian Mensah, Miami quarterback: 76.1 percent completions, best in FBS",
+                  "t": "3,970 passing yards, first in the country, and 36 touchdown passes.",
+                  "url": "https://www.cbssports.com/college-football/news/2026-heisman-trophy-finalists-jeremiah-smith-darian-mensah/",
+                  "src": "CBS Sports"
+                },
+                {
+                  "h": "Devon Dampier, Utah quarterback: 4,096 total yards and 45 total touchdowns",
+                  "t": "Including a 495-yard, five-touchdown game in the Big 12 Championship. Second Heisman finalist in Utah history.",
+                  "url": "https://sports.yahoo.com/college-football/articles/utahs-morgan-scalley-earns-national-044929582.html",
+                  "src": "Yahoo Sports"
+                },
+                {
+                  "h": "Gio Lopez, Wake Forest: 3,123 passing, 490 rushing, 37 total touchdowns",
+                  "t": "The fourth finalist, and his team is a top-four seed with a bye.",
+                  "url": "https://www.cbssports.com/college-football/news/2026-heisman-trophy-finalists-jeremiah-smith-darian-mensah/",
+                  "src": "CBS Sports"
+                },
+                {
+                  "h": "Places five through ten came out Thursday night, with no point totals published",
+                  "t": "5 Gunner Stockton of Georgia, 6 CJ Carr of Notre Dame, tied 7 Aiden Flora of Iowa State and Malachi Toney of Miami, 9 Nate Sheppard of Duke, tied 10 DeSean Bishop of Tennessee and Drew Mestemaker of Oklahoma State.",
+                  "url": "https://bleacherreport.com/articles/25543817-2026-heisman-trophy-voting-results-places-5-10-revealed-ahead-ceremony",
+                  "src": "Bleacher Report"
+                },
+                {
+                  "h": "The odds are FanDuel, not DraftKings - and the number came IN, not out",
+                  "t": "Smith was -2500 on Dec 8 and still -2500 on a Dec 11 board, with Bet365 also -2500 and Caesars -1500. Dampier is second at +1100 on FanDuel and as low as +750 at Bet365 and Caesars. Lopez +20000, Mensah +35000. One page's text claims BetMGM moved Smith to -5000. This show quoted -2800 a week ago.",
+                  "url": "https://bleacherreport.com/articles/25542938-heisman-2026-odds-predictions-jeremiah-smith-finalists-after-announcement",
+                  "src": "Bleacher Report"
+                },
+                {
+                  "h": "THE SEGMENT: a receiver is about to win the Heisman on an 8-4 team that is not in the playoff",
+                  "t": "Ohio State finished 22nd in the final AP poll. They beat Michigan 45-0 and lost to Nebraska, Oregon and USC.",
+                  "url": "https://ohiostatebuckeyes.com/news/2026/12/7/football-smith-named-finalist-for-heisman-trophy",
+                  "src": "Ohio State Athletics"
+                },
+                {
+                  "h": "And he has the hardware to back it up",
+                  "t": "AP Player of the Year with 38 of 42 first-place votes - Dampier got the other four - plus the Walter Camp Award. Career: 257 catches, 4,130 yards, 47 touchdowns, the most yards and touchdowns by a Big Ten receiver in his first three years. First three-time Big Ten Receiver of the Year. And the one that should end the argument: the first Power Four receiver with forty-plus games to average over a hundred yards a game for a career, at 100.7.",
+                  "url": "https://www.espn.com/college-football/story/_/id/50742789/ohio-state-star-wr-jeremiah-smith-named-ap-player-year",
+                  "src": "ESPN"
+                }
+              ]
+            },
+            {
+              "id": "carousel-awards",
+              "time": "9:56-10:00",
+              "title": "Topic 11. The carousel, the portal and the awards",
+              "items": [
+                {
+                  "h": "THE CAROUSEL ITEM OF THE WEEK IS A CIRCLE",
+                  "t": "Michigan fired Kyle Whittingham on Dec 6 after a 6-6 season in his only year - and the man he replaced at Utah, Morgan Scalley, just went 13-0 in his debut season, won the final Big 12 title and is the No. 2 seed. Scalley is Big 12 Coach of the Year and won the Walter Camp coaching award. One Yahoo headline calls him national coach of the year; its own body only names an AFCA regional award, so do not say national.",
+                  "url": "https://sports.yahoo.com/college-football/articles/utahs-morgan-scalley-earns-national-044929582.html",
+                  "src": "Yahoo Sports"
+                },
+                {
+                  "h": "Michigan's replacement is reportedly Jake Dickert - reported, not official",
+                  "t": "See the verify list. The detail that makes it a story: Dickert plans to coach Wake Forest through the playoff and will not be introduced at Michigan until after. Wake had extended him in mid-November and then offered a deal that would have pushed his average salary above ten million a year.",
+                  "url": "https://www.spokesman.com/stories/2026/dec/10/michigan-hiring-jake-dickert-who-plans-to-coach-wa/",
+                  "src": "Spokesman-Review / The Athletic"
+                },
+                {
+                  "h": "Dickert won AP All-ACC Coach of the Year on Dec 9 - that one is AP wire and safe",
+                  "t": "Do not call it a national AP award. Mensah won ACC player of the year on the same list.",
+                  "url": "https://www.butlereagle.com/20261209/ap-all-acc-miamis-mensah-clemsons-hampton-wake-forests-dickert-snag-top-honors-for-2026-season/",
+                  "src": "Butler Eagle / AP"
+                },
+                {
+                  "h": "The rest of the week's hires",
+                  "t": "Florida Atlantic hired Shannon Dawson, Miami's offensive coordinator. UTSA hired Zach Kittley, replacing Jeff Traylor, who went to Baylor. UTEP hired Bobby Petrino. Sam Houston took Matt Powledge, Eastern Michigan took Donte Williams, and Louisiana Monroe's Bryant Vincent resigned.",
+                  "url": "https://www.espn.com/college-football/story/_/id/50358611/2026-cfb-coaching-carousel-firings-hirings",
+                  "src": "ESPN"
+                },
+                {
+                  "h": "Two coordinator moves worth a line",
+                  "t": "Alabama fired offensive coordinator Ryan Grubb, and Baylor's Jake Spavital went to Arkansas on a three-year deal.",
+                  "url": "https://www.espn.com/college-football/story/_/id/50742166/baylor-dj-lagway-enter-transfer-portal-miss-bowl-game",
+                  "src": "ESPN"
+                },
+                {
+                  "h": "The portal is not open - it opens Jan 4 - but DJ Lagway is the headline",
+                  "t": "The Baylor quarterback is entering and will not play in the Texas Bowl. It is his second time in the portal after Florida, he has two years left, and his Baylor line was 2,561 yards, 17 touchdowns and six interceptions.",
+                  "url": "https://www.espn.com/college-football/story/_/id/50742166/baylor-dj-lagway-enter-transfer-portal-miss-bowl-game",
+                  "src": "ESPN"
+                },
+                {
+                  "h": "Awards already in hand - everything else was on last night's show, so pull it",
+                  "t": "Bronko Nagurski, best defender: Colin Simmons, Texas. Walter Camp player of the year: Jeremiah Smith. Burlsworth Trophy, best former walk-on: DeSean Bishop, Tennessee. Johnny Unitas Golden Arm: CJ Carr, Notre Dame. Campbell Trophy for academics: Duce Robinson, Florida State. The Eddie Robinson coach of the year comes Dec 17.",
+                  "url": "https://sports.yahoo.com/college-football/articles/college-football-awards-2026-full-210001958.html",
+                  "src": "Yahoo Sports"
+                },
+                {
+                  "h": "Tease",
+                  "t": "Trent at the top of the hour, and Thursday night's one-point game in Foxborough.",
+                  "url": "",
+                  "src": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hour 2",
+      "subtitle": "Trent Conner's fantasy five, then NFL Week 14 (10:00-11:00)",
+      "blocks": [
+        {
+          "title": "Block 1: Trent Conner's fantasy five",
+          "time": "10:00-10:05",
+          "segments": [
+            {
+              "id": "fantasy-five",
+              "time": "10:00-10:05",
+              "title": "Topic 12. Five minutes, hard out",
+              "items": [
+                {
+                  "h": "TRENT'S SEGMENT, NOT YOURS",
+                  "t": "Throw to him cold at the top of the hour, let him run, take it back at 10:05. Four beats and no more. If Trent is not there, read the byes, the Gibbs item and the two fades yourself in two minutes and go straight to Topic 13.",
+                  "url": "",
+                  "src": ""
+                },
+                {
+                  "h": "The calendar first, and it is good news: byes are over after this week",
+                  "t": "This week's byes are Arizona and Dallas, only two - and next week there are none at all. Anybody holding a Cardinal or a Cowboy needs one more week of cover and then never again.",
+                  "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+                  "src": "NFL.com"
+                },
+                {
+                  "h": "THE LEAD ITEM IS JAHMYR GIBBS AND IT IS NOT RESOLVED",
+                  "t": "Low ankle sprain. Did not practice Wednesday or Thursday, and had not practiced at all as of Friday afternoon. Campbell said that without at least a limited practice he could sit.",
+                  "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-tracker-week-14-latest-news-fantasy-implications-as-jahmyr-gibbs-ankle-remains-out-of-practice-parker-washington-shoulder-bhayshul-tuten-anklefoot-limited-140105445.html",
+                  "src": "Yahoo Sports"
+                },
+                {
+                  "h": "If Gibbs is out, Sione Vaki starts - and Gibbs said so himself",
+                  "t": "Vaki is 52 carries for 231 yards and four percent rostered, with Tennessee 21st against the run and having allowed the most rushing touchdowns in the league. Isiah Pacheco could also be activated off IR. That is the biggest free lineup swing of the week and it lands on the game with the highest total on the board.",
+                  "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-10/beat-jahmyr-gibbs-ankle-misses-another-practice",
+                  "src": "NBC Sports"
+                },
+                {
+                  "h": "Must-start: the whole Tennessee-Detroit game is the slate's best environment",
+                  "t": "Detroit's implied total is the highest of any team in Week 14. Tennessee is dead last, 32nd of 32, in fantasy points allowed to receivers at 43.4 a game, and 32nd against quarterbacks at 23.2.",
+                  "url": "https://draftedge.com/nfl/nfl-defense-vs-pos/",
+                  "src": "DraftEdge"
+                },
+                {
+                  "h": "Must-start: Cam Ward going the other way in that same game",
+                  "t": "The QB9 by consensus, and he has topped twenty points in five straight. Detroit allows 20.2 to quarterbacks, 29th-softest.",
+                  "url": "https://bleacherreport.com/articles/25543480-week-14-waiver-wire-best-pickups-and-sleepers-faab-analysis-predictions",
+                  "src": "Bleacher Report"
+                },
+                {
+                  "h": "Must-start: the Chicago offense at Miami",
+                  "t": "Chicago's implied total is second on the slate and Miami's is the lowest of all thirty teams playing.",
+                  "url": "https://www.sharpfootballanalysis.com/fantasy/nfl-implied-team-totals-tool/",
+                  "src": "Sharp Football Analysis"
+                },
+                {
+                  "h": "Must-start: Tee Higgins is back - with an honest counter",
+                  "t": "Limited Wednesday, full Thursday, said he feels great, expects to play. The counter: Kansas City is the second-stingiest defense against quarterbacks in the league at 12.6 points allowed, and Cincinnati's implied total is 22.5. He is a start on talent, not matchup.",
+                  "url": "https://espn.com/nfl/story/_/id/50745437/bengals-tee-higgins-hamstring-expects-face-chiefs",
+                  "src": "ESPN"
+                },
+                {
+                  "h": "Fade: Miami's passing game, with the counter that keeps it honest",
+                  "t": "A 12.5 implied total off our board and the third-worst sack rate allowed - but a total that low means garbage-time volume, and Caleb Douglas has a 27.5 percent target share since Week 9, so the volume survives.",
+                  "url": "https://www.sharpfootballanalysis.com/fantasy/nfl-waiver-wire-pickups-week-14-2026/",
+                  "src": "Sharp Football Analysis"
+                },
+                {
+                  "h": "Fade: Jayden Daniels against Houston",
+                  "t": "Houston is tenth in pressure rate. The counter: his MRI was reported clean and a mobile quarterback has a rushing floor.",
+                  "url": "https://www.nbcsports.com/fantasy/football/news/nfl-week-14-injury-report-michael-penix-out-all-eyes-on-jahmyr-gibbs-ankle-tee-higgins-hamstring",
+                  "src": "NBC Sports"
+                },
+                {
+                  "h": "Fade: Mason Rudolph at Jacksonville Monday night",
+                  "t": "Jacksonville allows the tenth-fewest points to quarterbacks and Pittsburgh's implied total is 16.0, third-lowest. The counter: Monday night is the only lever left for anyone who fell behind on Sunday.",
+                  "url": "https://www.sharpfootballanalysis.com/fantasy/nfl-implied-team-totals-tool/",
+                  "src": "Sharp Football Analysis"
+                },
+                {
+                  "h": "Fade: Atlanta's passing game at Cleveland",
+                  "t": "Michael Penix Jr. is listed out, Andy Dalton starts, Atlanta's implied total is 16.25 and it has the second-worst turnover rate in the league.",
+                  "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-tracker-week-14-latest-news-fantasy-implications-as-jahmyr-gibbs-ankle-remains-out-of-practice-parker-washington-shoulder-bhayshul-tuten-anklefoot-limited-140105445.html",
+                  "src": "Yahoo Sports"
+                },
+                {
+                  "h": "QB stream: Anthony Richardson at Philadelphia is the matchup play",
+                  "t": "Philadelphia allows 19.4 to quarterbacks, 26th-softest, and he ran 13 times for 53 and a score last week. He is 4.7 percent rostered on ESPN by one conversion and \"3 percent\" with no platform named by another - report both or neither.",
+                  "url": "https://www.sharpfootballanalysis.com/fantasy/nfl-waiver-wire-pickups-week-14-2026/",
+                  "src": "Sharp Football Analysis"
+                },
+                {
+                  "h": "AND CAM WARD IS THE BETTER PLAYER AND THE WORSE NUMBER",
+                  "t": "Three outlets published 41.1 percent converted-ESPN, 56 percent, and \"just under 60 percent\" on an ESPN basis. Say \"roughly forty to sixty depending on who you ask,\" or give no number. Do not pick one.",
+                  "url": "https://www.footballguys.com/article/2026-waiver-wire-wonders-week14",
+                  "src": "Footballguys"
+                },
+                {
+                  "h": "TE streams: Cade Otton at Baltimore, Darren Waller against New Orleans",
+                  "t": "Otton has twelve targets in two games with at least 9.8 points in each, Baltimore allows 11.8 to tight ends, and he is seven percent rostered on two columns that both say seven. FAAB one to five percent. Waller is 20.8 percent rostered on ESPN by conversion and \"less than 35 percent of Yahoo leagues\" by another outlet - two platforms, so name which.",
+                  "url": "https://bleacherreport.com/articles/25543480-week-14-waiver-wire-best-pickups-and-sleepers-faab-analysis-predictions",
+                  "src": "Bleacher Report"
+                },
+                {
+                  "h": "D-ST: Cleveland against Atlanta is the play, at seventeen percent rostered on Yahoo",
+                  "t": "Dalton starting, a 16.25 implied total, second-worst turnover rate in the league. Carolina against New Orleans at ten percent Yahoo is the deeper version.",
+                  "url": "https://www.fantasypros.com/2026/12/lets-stream-defenses-week-14-2026-fantasy-football/",
+                  "src": "FantasyPros"
+                },
+                {
+                  "h": "AND THE TRAP, THIRD WEEK RUNNING: two outlets still rank the Minnesota defense second and third among streamers",
+                  "t": "Minnesota played Thursday. One of those pages says \"updated December 10\" and still has them at number two. Both recommendations are dead - and so is anything on Minnesota or New England players published Dec 8 or 9.",
+                  "url": "https://www.nbcsports.com/fantasy/football/news/2026-fantasy-football-week-14-defense-dst-rankings-and-streamers",
+                  "src": "NBC Sports"
+                },
+                {
+                  "h": "STASH FIX ONE: Dylan Sampson is an UPGRADE, not a downgrade",
+                  "t": "Judkins is in concussion protocol and has not cleared. Sampson is the receiving back, has scored ten-plus in three of six and has not dropped below six points all season, and Atlanta has allowed the fourth-most points to running backs. FAAB nine percent. The counter that matters: Raheim Sanders was activated and played 24.3 percent of the snaps - it is a three-man backfield. And drop last week's claim that Sampson led Judkins in snap share; we could not verify it and Judkins posted 84 yards from scrimmage.",
+                  "url": "https://www.si.com/onsi/fantasy/injuries/fantasy-football-injury-update-quinshon-judkins-elevates-browns-sleeper-rb",
+                  "src": "Sports Illustrated"
+                },
+                {
+                  "h": "STASH FIX TWO: Will Shipley is an upgrade, the foot is resolved",
+                  "t": "Full participant Wednesday, no designation, and he led the Eagles backfield in snaps in Week 13 at a 49 percent share. The \"out multiple weeks\" stories are outdated - do not read them.",
+                  "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-06/will-shipley-leads-eagles-backfield-in-snaps",
+                  "src": "NBC Sports"
+                },
+                {
+                  "h": "STASH FIX THREE: Konata Mumpfield is NOT cut - that was wrong and he is a top add",
+                  "t": "An active Ram, a top rest-of-season add by two expert votes, a route on 96 percent of dropbacks, and ten of thirteen targets for 183 yards over three games with Nacua and Adams out. Rostership splits 20.5 percent ESPN by conversion against 35 percent on an unnamed platform.",
+                  "url": "https://www.sharpfootballanalysis.com/fantasy/nfl-waiver-wire-pickups-week-14-2026/",
+                  "src": "Sharp Football Analysis"
+                },
+                {
+                  "h": "Holds and a graduate: Perine, Roush, Justice Hill",
+                  "t": "Samaje Perine is a goal-line flex, not a startable flex - seven carries, two inside the five, a touchdown, and zero targets, 33 percent rostered on ESPN from two sources that agree. Sam Roush is snaps without production: 78 percent of snaps and zero catches on two targets, while Stephen Carlson had four targets on fourteen fewer snaps - hold him for Chicago's implied total, not his target share, and Loveland is two to four weeks. Justice Hill graduates to a flex at 30.2 percent of Baltimore's carries and a 15 percent target share over four games, 32 percent rostered on ESPN from two independent sources; the counter is that Lamar Jackson is likely out for the regular season.",
+                  "url": "https://fantasysixpack.net/2026-fantasy-football-usage-report-week-13/",
+                  "src": "Fantasy Six Pack"
+                },
+                {
+                  "h": "THREE NAMES TO TAKE OFF THE SHEET ENTIRELY",
+                  "t": "Tyrone Tracy Jr. is on injured reserve with his own hamstring - not Skattebo's calf - was not activated for the Dallas game, and cannot be started. Andrei Iosivas' premise died when Higgins went full Thursday. And Brandon Aiyuk is a practice-squad player who has not been elevated in three weeks - and one outlet listed him as a Week 14 streamer anyway. Dallas Goedert is still not practicing. If a column ranks either man, that column is broken.",
+                  "url": "https://www.giants.com/news/week-14-tracker-latest-news-notes-roster-moves-seattle-seahawks",
+                  "src": "Giants.com"
+                },
+                {
+                  "h": "New stashes, four names",
+                  "t": "Caleb Douglas, Miami - a 27.5 percent target share and a 43.5 percent air-yard share since Week 9, 37.1 percent rostered on ESPN by conversion; the 12.5 implied total is this week's problem, not next week's. Germie Bernard, Seattle - a route on 100 and 89.7 percent of dropbacks in his last two games, 31.9 percent ESPN by conversion. Harrison Wallace III, Arizona - ten catches for 114 last week against eighteen career receptions, and he is on bye, which is exactly why he is cheap today. And Isiah Pacheco as the pure contingency behind Gibbs.",
+                  "url": "https://www.sharpfootballanalysis.com/fantasy/nfl-waiver-wire-pickups-week-14-2026/",
+                  "src": "Sharp Football Analysis"
+                },
+                {
+                  "h": "ITEMS TRENT MUST CHECK THIS MORNING",
+                  "t": "Gibbs' designation, which is the whole segment. Judkins' concussion clearance. Pacheco's activation. Higgins, confirm he was not downgraded Friday. Loveland's actual designation - nobody published one. Skattebo, where two outlets disagree on Wednesday. Whether Aiyuk was elevated. Jayden Daniels' ankle. And re-pull the implied totals: the published set we cross-checked against is from Monday with zero line movement on any game, which is itself a reason not to trust it.",
+                  "url": "https://www.sharpfootballanalysis.com/fantasy/nfl-implied-team-totals-tool/",
+                  "src": "Sharp Football Analysis"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Block 2: What already happened",
+          "time": "10:05-10:25",
+          "segments": [
+            {
+              "id": "tnf-vikings-patriots",
+              "time": "10:05-10:11",
+              "title": "Topic 13. Thursday night: Vikings 10, Patriots 9",
+              "items": [
+                {
+                  "h": "A one-point game at Gillette with no touchdown passes and four interceptions in it",
+                  "t": "Minnesota is 10-3 on a three-game winning streak; New England is 7-6 and its two-game streak is over. Attendance 64,628 on Prime Video. Score matched three ways.",
+                  "url": "https://www.espn.com/nfl/recap?gameId=401873109",
+                  "src": "ESPN"
+                },
+                {
+                  "h": "By quarter it tells the story",
+                  "t": "Minnesota 0-0-7-3. New England 0-3-0-6. Nobody scored in the first quarter and New England never found the end zone all night.",
+                  "url": "https://www.espn.com/nfl/recap?gameId=401873109",
+                  "src": "ESPN"
+                },
+                {
+                  "h": "The quarterback lines are almost identical and both are bad",
+                  "t": "Kirk Cousins 24-of-38, 266 yards, no touchdowns, two interceptions and a fumble. Tommy DeVito 16-of-33, 163 yards, no touchdowns, two interceptions, sacked three times.",
+                  "url": "https://www.espn.com/nfl/recap?gameId=401873109",
+                  "src": "ESPN"
+                },
+                {
+                  "h": "How it ended: a rookie interception in the final minute",
+                  "t": "Jacob Thomas picked off DeVito to end it. Charles Demmings had Minnesota's other pick. Jordan Mason scored the go-ahead touchdown. Justin Jefferson had seven catches for 83.",
+                  "url": "https://www.espn.com/nfl/recap?gameId=401873109",
+                  "src": "ESPN"
+                },
+                {
+                  "h": "And the best individual item came from the losing team: a sixty-yard field goal",
+                  "t": "Andy Borregales made three field goals including a 60-yarder. New England kicked three times and scored nine points.",
+                  "url": "https://www.espn.com/nfl/recap?gameId=401873109",
+                  "src": "ESPN"
+                },
+                {
+                  "h": "The number that should embarrass New England: 193 total yards at home",
+                  "t": "And zero touchdowns.",
+                  "url": "https://www.espn.com/nfl/recap?gameId=401873109",
+                  "src": "ESPN"
+                },
+                {
+                  "h": "Injuries out of it",
+                  "t": "Minnesota lost tight end Gavin Bartholomew, knee, ruled out. Justin Jefferson left late after a hit from Kevin Byard and said afterward he was OK. New England: right tackle Morgan Moses' knee, he returned; tackle Caleb Lomu ruled out with a knee; cornerback Carlton Davis III left with a knee; and Marcus Jones was helped off late with a chest injury.",
+                  "url": "https://www.espn.com/nfl/recap?gameId=401873109",
+                  "src": "ESPN"
+                }
+              ]
+            },
+            {
+              "id": "week13-rewind",
+              "time": "10:11-10:18",
+              "title": "Topic 14. Week 13 rewind, and three upsets that reordered two races",
+              "items": [
+                {
+                  "h": "START WITH ARIZONA: Cardinals 39, Eagles 38",
+                  "t": "Arizona's first home win of the season, ending an eleven-game home losing streak, and the franchise's 600th win. Kedon Slovis, in his first NFL start, threw for 309 and three touchdowns. Mack Wilson picked off Joe Milton III twice late to set up the winner. Reggie Virgil had two catches for 114 yards and two scores, including a 91-yard catch-and-run - two catches, two touchdowns. Saquon Barkley ran for 100 and two in the loss.",
+                  "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+                  "src": "NFL.com"
+                },
+                {
+                  "h": "Then the one that moved the AFC: Patriots 26, Bills 24",
+                  "t": "New England stopped Josh Allen on fourth-and-goal from the half-yard line in the final seconds. DeVito threw for 196 and two in the first half; Allen was held to 217, two and a pick; Christian Elliss had twelve tackles. It gave New England the season sweep of Buffalo and dropped Buffalo's top-seed chance from 74 percent to 60.",
+                  "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+                  "src": "NFL.com"
+                },
+                {
+                  "h": "And the third: Titans 27, Commanders 20 - a 2-10 team beat a playoff hopeful",
+                  "t": "Cam Ward 285, two touchdowns, no interceptions. Washington's playoff odds fell to 15 percent.",
+                  "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+                  "src": "NFL.com"
+                },
+                {
+                  "h": "THE RECORD THAT ACTUALLY BROKE, in that same game",
+                  "t": "Tennessee rookie Carnell Tate put up 187 receiving yards, breaking Bill Groman's franchise rookie record of 182 from 1960. He caught an 83-yard touchdown from Ward on the game's first snap and had six catches. He was named Rookie of the Week - and he was listed questionable with a shoulder and neck as of Dec 8, so check him before talking about today.",
+                  "url": "https://www.centraloregondaily.com/sports/carnell-tate-stats-today-as-titans-wr-sets-franchises-rookie-receiving-record/article_8fcaf1be-a43f-553e-9222-7586a8575117.html",
+                  "src": "Central Oregon Daily"
+                },
+                {
+                  "h": "And the one that TIED - say TIED",
+                  "t": "Jahmyr Gibbs' league-leading seventeenth rushing touchdown tied Terrell Davis for the most rushing touchdowns by a player in his first four seasons.",
+                  "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+                  "src": "NFL.com"
+                },
+                {
+                  "h": "The rest of the board",
+                  "t": "Detroit 20, Atlanta 12. Chicago 27, Jacksonville 9. Cleveland 27, Cincinnati 10. Green Bay 33, New Orleans 20. San Francisco 33, New York 23. Tampa Bay 20, LA Chargers 12. Denver 41, Miami 10. Minnesota 30, Carolina 17. Pittsburgh 13, Houston 10. And Monday, Seattle 36, Dallas 10.",
+                  "url": "https://www.cbssports.com/nfl/scoreboard/2026/regular/13/",
+                  "src": "CBS Sports"
+                },
+                {
+                  "h": "The Bears are 10-2 for the first time since 2006",
+                  "t": "Caleb Williams threw three touchdowns, two to Rome Odunze for 129 yards, Jaylon Johnson had a sack and two interceptions, and Trevor Lawrence threw three interceptions.",
+                  "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+                  "src": "NFL.com"
+                },
+                {
+                  "h": "Shedeur Sanders' first full-time start, and a Burrow first",
+                  "t": "Cleveland won 27-10, including a 66-yard touchdown to KC Concepcion - and Joe Burrow failed to throw a touchdown pass for the first time all season. Cleveland lost linebacker Carson Schwesinger for the season to a leg injury in the win.",
+                  "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+                  "src": "NFL.com"
+                },
+                {
+                  "h": "New Orleans ran for 246 yards in a loss",
+                  "t": "Travis Etienne had 118 in Spencer Rattler's first start, and Jordan Love threw for 344 and three the other way, with Matthew Golden at 136 and a score and Christian Watson at 103 and a score.",
+                  "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+                  "src": "NFL.com"
+                },
+                {
+                  "h": "Denver 41-10, in a game honoring a coach who had just died",
+                  "t": "Bo Nix posted a 143.5 passer rating with three touchdowns, in a game honoring defensive line coach Jamar Cain, who died the week before. Miami has now lost six straight.",
+                  "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+                  "src": "NFL.com"
+                },
+                {
+                  "h": "Pittsburgh won on a walk-off from 32",
+                  "t": "Chris Boswell's kick, with Rudolph at 286 and a score. Houston's playoff odds fell to 10 percent.",
+                  "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+                  "src": "NFL.com"
+                },
+                {
+                  "h": "Brock Purdy's week is worth a line, and he is chasing something today",
+                  "t": "A third straight game with three-plus touchdowns and no interceptions, a 49ers first, with four against the Giants.",
+                  "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+                  "src": "NFL.com"
+                },
+                {
+                  "h": "The two teams that went out",
+                  "t": "The Chargers and the Dolphins were eliminated from playoff contention in Week 13.",
+                  "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+                  "src": "NFL.com"
+                }
+              ]
+            },
+            {
+              "id": "standings-clinch",
+              "time": "10:18-10:25",
+              "title": "Topic 15. The standings, the picture and the clinching",
+              "items": [
+                {
+                  "h": "Records post-Thursday, and for once two sources agree exactly",
+                  "t": "nfl.com's conference standings page and NBC Sports' Week 14 playoff picture agree seed for seed and record for record - say both agree. Note nfl.com renders its own heading as a raw template placeholder; the records underneath are fine.",
+                  "url": "https://www.nfl.com/standings/conference/2026/reg",
+                  "src": "NFL.com"
+                },
+                {
+                  "h": "AFC seeds",
+                  "t": "1 Bills 10-2, 2 Broncos 9-3, 3 Jaguars 8-4, 4 Steelers 8-4, 5 Chiefs 9-3, 6 Bengals 8-4, 7 Browns 7-5. In the hunt: Patriots 7-6, Texans 5-7, Raiders 5-7.",
+                  "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14",
+                  "src": "NBC Sports"
+                },
+                {
+                  "h": "NFC seeds",
+                  "t": "1 49ers 11-1, 2 Bears 10-2, 3 Giants 7-4-1, 4 Panthers 6-6, 5 Vikings 10-3, 6 Lions 9-3, 7 Packers 7-5. In the hunt: Seahawks 7-5, Rams 7-5, Commanders 5-6-1.",
+                  "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14",
+                  "src": "NBC Sports"
+                },
+                {
+                  "h": "THE ODDITY IS STILL HERE, FOURTH STRAIGHT WEEK, IN A NEW AND BETTER VERSION",
+                  "t": "The Vikings are 10-3 and seeded fifth. The Bears are 10-2 and seeded second. Minnesota has the second-best record in the conference and would be on the road in round one, because Chicago leads the division. And Carolina at 6-6 is still seeded fourth, ahead of a 10-3 Minnesota and a 9-3 Detroit. Division winners take one through four.",
+                  "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14",
+                  "src": "NBC Sports"
+                },
+                {
+                  "h": "NOBODY HAS CLINCHED ANYTHING - and here is the cleanest way to say it",
+                  "t": "There is not one x, y or z marker on nfl.com's own standings page this morning. We did find the league's clinching-scenarios page and it names no clinched team.",
+                  "url": "https://www.nfl.com/news/playoff-clinching-scenarios-week-14-2026-nfl-season",
+                  "src": "NFL.com"
+                },
+                {
+                  "h": "Only three clinching scenarios exist for the entire week",
+                  "t": "Buffalo clinches a playoff berth if Buffalo wins and Cincinnati loses and Cleveland loses. San Francisco clinches the NFC West with a win, or a tie plus a Seattle loss or tie. And San Francisco clinches a berth if Green Bay loses - which means the Sunday night game can clinch a playoff spot for a team that is not playing in it.",
+                  "url": "https://www.nfl.com/news/playoff-clinching-scenarios-week-14-2026-nfl-season",
+                  "src": "NFL.com"
+                },
+                {
+                  "h": "On the other end: four teams out, and say whose label that is",
+                  "t": "Tennessee, the Chargers, Miami and Arizona are mathematically eliminated - and that is NBC's label, not the league's. NBC describes the Colts, Eagles, Falcons and Saints as out of contention but does NOT apply the elimination label to them. Do not call those four eliminated.",
+                  "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14",
+                  "src": "NBC Sports"
+                },
+                {
+                  "h": "Everything else you hear today is probability, not league math",
+                  "t": "The ones we can source: Green Bay is at 24 percent, rising to 36 with a win and falling to 16 with a loss. Pittsburgh is at 95.8 percent with a 46.6 percent shot at the AFC North.",
+                  "url": "https://www.espn.com/nfl/story/_/id/50741922/week-14-picks-predictions-schedule-fantasy-odds-2026",
+                  "src": "ESPN"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Block 3: Week 14 picks, the Vegas numbers and the locks",
+          "time": "10:25-11:00",
+          "segments": [
+            {
+              "id": "nfl-board",
+              "time": "10:25-10:33",
+              "title": "Topic 16. The board",
+              "items": [
+                {
+                  "h": "THE SCHEDULING FACT FIRST: thirteen games left, twelve tomorrow, one Monday, none today",
+                  "t": "The first Saturday NFL games of the year are next week - Seahawks at Eagles and Bears at Bills on Saturday Dec 19.",
+                  "url": "https://www.nfl.com/schedules/2026/by-week/week-14",
+                  "src": "NFL.com"
+                },
+                {
+                  "h": "Tennessee at Detroit, Sun 1:00, FOX: Detroit -9.5 with a 53.5",
+                  "t": "The biggest spread and the highest total on the board in the same game - and Gibbs may not play in it.",
+                  "url": "https://www.espn.com/nfl/odds",
+                  "src": "ESPN / DraftKings"
+                },
+                {
+                  "h": "Kansas City at Cincinnati, Sun 1:00, FOX: KC -2.5 with a 47.5",
+                  "t": "Second-highest total on the board.",
+                  "url": "https://www.espn.com/nfl/odds",
+                  "src": "ESPN / DraftKings"
+                },
+                {
+                  "h": "Chicago at Miami, Sun 1:00, CBS: Chicago -15.5 with a 40.5",
+                  "t": "The second-biggest spread on the board.",
+                  "url": "https://www.espn.com/nfl/odds",
+                  "src": "ESPN / DraftKings"
+                },
+                {
+                  "h": "Atlanta at Cleveland, Sun 1:00, CBS: Cleveland -3 with a 35.5",
+                  "t": "The lowest total on the board, with Penix out and Dalton starting.",
+                  "url": "https://www.espn.com/nfl/odds",
+                  "src": "ESPN / DraftKings"
+                },
+                {
+                  "h": "The rest of the 1:00 window",
+                  "t": "Houston at Washington, CBS, Houston -3 with a 44.5. New Orleans at Carolina, CBS, Carolina -5.5 with a 45.5. Denver at the Jets, CBS, Denver -3 with a 42.5. Indianapolis at Philadelphia, FOX, Philadelphia -3 with a 42.5 - and see the verify list on who plays quarterback. Tampa Bay at Baltimore, FOX, Baltimore -2.5 with a 43.5.",
+                  "url": "https://www.espn.com/nfl/odds",
+                  "src": "ESPN / DraftKings"
+                },
+                {
+                  "h": "The afternoon window",
+                  "t": "4:05 - LA Chargers at Las Vegas, CBS, Las Vegas -3 with a 43.5. 4:25 - LA Rams at San Francisco, FOX, San Francisco -5.5 with a 46.5, and the Giants at Seattle, FOX, Seattle -8.5 with a 39.5.",
+                  "url": "https://www.espn.com/nfl/odds",
+                  "src": "ESPN / DraftKings"
+                },
+                {
+                  "h": "Primetime",
+                  "t": "Buffalo at Green Bay, Sunday 8:20 on NBC, Buffalo -2.5 with a 50.5. Pittsburgh at Jacksonville, Monday 8:15 on ESPN, Jacksonville -6.5 with a 38.5.",
+                  "url": "https://www.cbssports.com/nfl/schedule/",
+                  "src": "CBS Sports"
+                },
+                {
+                  "h": "THE DISCIPLINE ON THE MOVES: the only openers we can name a book for are Borgata's",
+                  "t": "So these are Borgata-to-DraftKings, and we are saying so rather than blending them.",
+                  "url": "https://www.vegasinsider.com/nfl/nfl-week-14-odds-2026/",
+                  "src": "VegasInsider"
+                },
+                {
+                  "h": "The two biggest moves, both a point and a half",
+                  "t": "San Francisco went from -4 to -5.5 against the Rams. And Seattle went from -7 to -8.5 against the Giants while the total fell from 41 to 39.5 - the spread up and the total down in the same game, which is the market saying one team cannot score.",
+                  "url": "https://www.vegasinsider.com/nfl/nfl-week-14-odds-2026/",
+                  "src": "VegasInsider"
+                },
+                {
+                  "h": "Two near pick-ems that became real favorites",
+                  "t": "Kansas City from -1.5 to -2.5 at Cincinnati, and Baltimore from -1.5 to -2.5 against Tampa Bay. Both a full point.",
+                  "url": "https://www.vegasinsider.com/nfl/nfl-week-14-odds-2026/",
+                  "src": "VegasInsider"
+                },
+                {
+                  "h": "The biggest total move we can source cleanly",
+                  "t": "Chicago-Miami came down two and a half, from 43 to 40.5, with the spread also coming in a point to -15.5. Six other games moved a point toward the underdog - Cleveland, New Orleans, Indianapolis, the Chargers - and the Jets and Washington by a half.",
+                  "url": "https://www.vegasinsider.com/nfl/nfl-week-14-odds-2026/",
+                  "src": "VegasInsider"
+                },
+                {
+                  "h": "The intra-week swings, because they show how unsettled this board was",
+                  "t": "The Bears touched -17.5 early Sunday before settling at -15.5. The Lions peaked at -10 and bottomed at -7.5 - a two-and-a-half point range on the game with the highest total. Kansas City touched -3 at some books on heavy early money. Denver was briefly -4.5.",
+                  "url": "https://www.vegasinsider.com/nfl/nfl-week-14-odds-2026/",
+                  "src": "VegasInsider"
+                },
+                {
+                  "h": "AND DO NOT DO A \"BIGGEST MOVE OF THE WEEK\" ON TITANS-LIONS",
+                  "t": "See the verify list: two sources give openers seven and a half points apart on the same total.",
+                  "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
+                  "src": "ESPN"
+                }
+              ]
+            },
+            {
+              "id": "snf-bills-packers",
+              "time": "10:33-10:40",
+              "title": "Topic 17. Sunday Night Football: Bills at Packers, 8:20 NBC",
+              "items": [
+                {
+                  "h": "Buffalo 10-2 at Green Bay 7-5, at Lambeau. Buffalo -2.5 with a 50.5",
+                  "t": "The second-highest total on the board. ESPN's own preview says 49.5, so name our board. Tirico, Collinsworth and Melissa Stark.",
+                  "url": "https://awfulannouncing.com/nfl/week-14-schedule-2026-tv-announcers.html",
+                  "src": "Awful Announcing"
+                },
+                {
+                  "h": "THE STORY IS A NUMBER THAT SHOULD NOT BELONG TO JOSH ALLEN",
+                  "t": "He has thrown at least one interception in six straight games. Twelve on the season. Coach Joe Brady has pointed at the play-calling; Allen says the problem is his own connection with Brady. That disagreement, in public, between a quarterback and his coordinator, is the segment.",
+                  "url": "https://www.espn.com/nfl/story/_/id/50741922/week-14-picks-predictions-schedule-fantasy-odds-2026",
+                  "src": "ESPN"
+                },
+                {
+                  "h": "Now put the matchup on it",
+                  "t": "Green Bay's defense ranks second in the NFL in interceptions and in interception rate - the worst possible opponent for a quarterback in a six-game giveaway streak. And Micah Parsons has three sacks in two games since returning.",
+                  "url": "https://www.espn.com/nfl/story/_/id/50741922/week-14-picks-predictions-schedule-fantasy-odds-2026",
+                  "src": "ESPN"
+                },
+                {
+                  "h": "The stakes both ways, and one of them involves a team that is not playing",
+                  "t": "Green Bay is at 24 percent to make the playoffs, 36 with a win, 16 with a loss. Buffalo can clinch a berth under one scenario - and a Green Bay loss clinches a berth for San Francisco.",
+                  "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-week-14-playoff-scenarios-49ers-can-clinch-nfc-west-bills-can-clinch-playoff-berth",
+                  "src": "NBC Sports"
+                },
+                {
+                  "h": "Buffalo comes off the half-yard-line stop at New England",
+                  "t": "That loss dropped their top-seed odds from 74 percent to 60.",
+                  "url": "https://www.nfl.com/news/2026-nfl-season-week-13-what-we-learned-from-sunday-s-games",
+                  "src": "NFL.com"
+                },
+                {
+                  "h": "The injuries that matter",
+                  "t": "Buffalo's Joshua Palmer is on IR with a hamstring. Green Bay lost Jayden Reed for the season to neck surgery - and the Packers still have two thousand-yard receivers, Christian Watson at 1,084 and Matthew Golden at 1,028. Josh Jacobs' finger had him limited Thursday; he is expected to play.",
+                  "url": "https://sports.yahoo.com/nfl/articles/nfl-receiving-yardage-leaders-entering-044703123.html",
+                  "src": "Yahoo Sports"
+                },
+                {
+                  "h": "ESPN's three pickers split two-one for Green Bay and its own FPI gives Buffalo 59.4 percent",
+                  "t": "That disagreement is a fine place to put the panel.",
+                  "url": "https://www.espn.com/nfl/story/_/id/50741922/week-14-picks-predictions-schedule-fantasy-odds-2026",
+                  "src": "ESPN"
+                }
+              ]
+            },
+            {
+              "id": "mnf-steelers-jaguars",
+              "time": "10:40-10:46",
+              "title": "Topic 18. Monday Night Football: Steelers at Jaguars, 8:15 ESPN",
+              "items": [
+                {
+                  "h": "Two 8-4 teams. Jacksonville -6.5 with a 38.5, and that total has come down two points",
+                  "t": "Buck and Aikman with Salters and Rutledge; say \"ESPN, with the McAfee Field Pass on ESPN2.\"",
+                  "url": "https://awfulannouncing.com/nfl/week-14-schedule-2026-tv-announcers.html",
+                  "src": "Awful Announcing"
+                },
+                {
+                  "h": "LEAD WITH THIS - IT IS THE BEST STAT IN THE HOUR",
+                  "t": "Jacksonville has scored thirty-four or more points in eight straight home games. That is the longest streak of its kind in NFL history. And the total on this game is 38.5.",
+                  "url": "https://www.espn.com/nfl/story/_/id/50741922/week-14-picks-predictions-schedule-fantasy-odds-2026",
+                  "src": "ESPN"
+                },
+                {
+                  "h": "Then the split that explains the six and a half",
+                  "t": "Pittsburgh is 1-4 on the road and undefeated at home. Two teams with the same record and opposite road profiles.",
+                  "url": "https://www.espn.com/nfl/story/_/id/50741922/week-14-picks-predictions-schedule-fantasy-odds-2026",
+                  "src": "ESPN"
+                },
+                {
+                  "h": "Mason Rudolph starts for Pittsburgh. Jacksonville's starter is not named by any source we found",
+                  "t": "See the verify list. Lawrence took the Week 13 snaps and threw three interceptions at Chicago.",
+                  "url": "https://www.espn.com/nfl/story/_/id/50741922/week-14-picks-predictions-schedule-fantasy-odds-2026",
+                  "src": "ESPN"
+                },
+                {
+                  "h": "The stakes",
+                  "t": "Pittsburgh is at 95.8 percent to make the field with a 46.6 percent shot at the division. Both are 8-4 and the loser's path narrows badly.",
+                  "url": "https://www.espn.com/nfl/story/_/id/50741922/week-14-picks-predictions-schedule-fantasy-odds-2026",
+                  "src": "ESPN"
+                },
+                {
+                  "h": "The injury to watch is a fantasy and a football item at once",
+                  "t": "Bhayshul Tuten's ankle and foot. He has missed two games, was working off to the side, and two outlets disagree on whether he practiced Thursday - one says not seen, one says limited. Newly signed J.K. Dobbins' role is uncertain and Chris Rodriguez Jr. is the other back. Parker Washington's shoulder and Brenton Strange's concussion kept them out in Week 13.",
+                  "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-10/bhayshul-tuten-foot-ankle-not-seen-at-practice",
+                  "src": "NBC Sports"
+                },
+                {
+                  "h": "ESPN's three pickers all take Jacksonville and the FPI says 66.5 percent",
+                  "t": "If anybody on the panel wants Pittsburgh plus six and a half, make them say why.",
+                  "url": "https://www.espn.com/nfl/story/_/id/50741922/week-14-picks-predictions-schedule-fantasy-odds-2026",
+                  "src": "ESPN"
+                }
+              ]
+            },
+            {
+              "id": "implied-totals",
+              "time": "10:46-10:53",
+              "title": "Topic 19. The Vegas numbers and the records in reach",
+              "items": [
+                {
+                  "h": "IMPLIED TEAM TOTALS, computed off the DraftKings board above",
+                  "t": "Favorite is total plus spread over two, underdog is total minus spread over two. These are our numbers, not published figures, and the arithmetic has been verified in code.",
+                  "url": "https://www.espn.com/nfl/odds",
+                  "src": "ESPN / DraftKings"
+                },
+                {
+                  "h": "The full set",
+                  "t": "Lions 31.5 / Titans 22.0. Bears 28.0 / Dolphins 12.5. Bills 26.5 / Packers 24.0. 49ers 26.0 / Rams 20.5. Panthers 25.5 / Saints 20.0. Chiefs 25.0 / Bengals 22.5. Seahawks 24.0 / Giants 15.5. Texans 23.75 / Commanders 20.75. Raiders 23.25 / Chargers 20.25. Ravens 23.0 / Buccaneers 20.5. Broncos 22.75 / Jets 19.75. Eagles 22.75 / Colts 19.75. Jaguars 22.5 / Steelers 16.0. Browns 19.25 / Falcons 16.25.",
+                  "url": "https://www.espn.com/nfl/odds",
+                  "src": "ESPN / DraftKings"
+                },
+                {
+                  "h": "Highest is Detroit at 31.5, the only team over thirty - and it may not have Gibbs",
+                  "t": "Then Chicago at 28.0.",
+                  "url": "",
+                  "src": ""
+                },
+                {
+                  "h": "AND THE NUMBER OF THE WEEK IS MIAMI AGAIN, AT TWELVE AND A HALF",
+                  "t": "For the second week running the Dolphins have the lowest implied total this show has put on the board; last week it was ten. The next-lowest team this week is the Giants at 15.5, then Pittsburgh at 16.0 and Atlanta at 16.25. Four teams under eighteen, and two of them are playing in primetime games.",
+                  "url": "",
+                  "src": ""
+                },
+                {
+                  "h": "THE STACK GAME IS THE SUNDAY NIGHT GAME, AND IT IS THE ONLY ONE",
+                  "t": "Bills-Packers at 26.5 and 24.0 is the only game on the board where both teams clear twenty-four. Three games have both teams over twenty-two - that one, Chiefs-Bengals at 25.0 and 22.5, and Lions-Titans at 31.5 and 22.0. The Sunday night game has the best combined number on the board, which is not how it usually works.",
+                  "url": "",
+                  "src": ""
+                },
+                {
+                  "h": "And the game to use the defenses in is Atlanta at Cleveland",
+                  "t": "19.25 and 16.25, the lowest combined implied total on the board, with a 35.5.",
+                  "url": "",
+                  "src": ""
+                },
+                {
+                  "h": "The caution, same as always",
+                  "t": "One point of total movement moves two implied numbers by half a point each, these came off Thursday night's board, and one injury decision moves Detroit's 31.5. Re-check before you build anything on them.",
+                  "url": "",
+                  "src": ""
+                },
+                {
+                  "h": "Ja'Marr Chase needs 67 yards for 8,000 career - fourth-fastest ever",
+                  "t": "In 90 games, behind only Lance Alworth, Justin Jefferson and Julio Jones, and ahead of Randy Moss. He also becomes the third player under 27 to get there. From the league's own \"What To Look For\" page, the best-sourced material in the hour.",
+                  "url": "https://media.nfl.com/football-information/2026/what-to-look-for/what-to-look-for---week-14",
+                  "src": "NFL.com"
+                },
+                {
+                  "h": "Derrick Henry needs nineteen scrimmage yards for something no running back has ever done",
+                  "t": "A thousand scrimmage yards and ten scrimmage touchdowns in nine straight seasons. And 104 rushing yards including postseason puts him at 15,000.",
+                  "url": "https://media.nfl.com/football-information/2026/what-to-look-for/what-to-look-for---week-14",
+                  "src": "NFL.com"
+                },
+                {
+                  "h": "Jahmyr Gibbs, health permitting, leads the league with 1,879 scrimmage yards and nineteen scrimmage touchdowns",
+                  "t": "130 yards passes Jim Brown for fifth-most in a player's first thirteen games of a season.",
+                  "url": "https://media.nfl.com/football-information/2026/what-to-look-for/what-to-look-for---week-14",
+                  "src": "NFL.com"
+                },
+                {
+                  "h": "Brock Purdy can become the fourth quarterback ever to do it four straight games in one season",
+                  "t": "Four straight games of 250 yards, three touchdowns and no interceptions - joining Brady, Brees and Russell Wilson.",
+                  "url": "https://media.nfl.com/football-information/2026/what-to-look-for/what-to-look-for---week-14",
+                  "src": "NFL.com"
+                },
+                {
+                  "h": "Amon-Ra St. Brown needs seven catches for a first in NFL history",
+                  "t": "Ninety-plus receptions in each of his first six seasons.",
+                  "url": "https://media.nfl.com/football-information/2026/what-to-look-for/what-to-look-for---week-14",
+                  "src": "NFL.com"
+                },
+                {
+                  "h": "Jets rookie David Bailey is at 11.5 sacks - and SAY TIES, BOTH TIMES",
+                  "t": "One sack ties Leslie O'Neal for most in a player's first twelve games since 1982; 1.5 ties Dwight Freeney and Micah Parsons for third-most rookie sacks. Third straight week this trap has come up with Bailey's name on it.",
+                  "url": "https://media.nfl.com/football-information/2026/what-to-look-for/what-to-look-for---week-14",
+                  "src": "NFL.com"
+                },
+                {
+                  "h": "AND THE ONE THIS SHOW HAS TO CORRECT: Jaxon Smith-Njigba is at 1,377 yards, not 1,345",
+                  "t": "That was a stale ESPN page. He had two catches for 32 yards Monday night. By our own arithmetic he needs 623 yards in five games, about 124.6 a game, to reach 2,000, against a season average of 114.75. He is behind the pace now, not on it. Say the math is ours. He does need only 72 yards for 5,000 career, which would make him the fifth player under 25 to get there.",
+                  "url": "https://www.rotowire.com/football/headlines/jaxon-smith-njigba-news-extremely-quiet-in-week-13-win-652111",
+                  "src": "RotoWire"
+                }
+              ]
+            },
+            {
+              "id": "locks-close",
+              "time": "10:53-11:00",
+              "title": "Topic 20. Locks of the week and the close",
+              "items": [
+                {
+                  "h": "One NFL play and one sentence from each panelist",
+                  "t": "Name the book and say the board is Thursday night's DraftKings.",
+                  "url": "",
+                  "src": ""
+                },
+                {
+                  "h": "THE CLOSE, and hit all six",
+                  "t": "There are no NFL games today - everything we just picked is tomorrow and Monday, and the one football game on American television this afternoon is Army-Navy at 3:00. For the third straight week there are no official injury designations on any Sunday or Monday game, and this week the league's page does not even list the injuries - so nobody says \"questionable\" on this air. Jahmyr Gibbs has not practiced all week and Detroit is giving nine and a half with the highest total on the board. Miami's implied total is twelve and a half, the second straight week they have been the lowest number we have put up. Nobody in this league has clinched anything yet - there is not an x on the board - and a Green Bay loss tomorrow night clinches a playoff berth for San Francisco, which is not playing in that game. And the Heisman goes to a wide receiver tonight at 7:00 whose team is 8-4 and not in the playoff.",
+                  "url": "",
+                  "src": ""
+                },
+                {
+                  "h": "Tease tonight and next week",
+                  "t": "The Heisman at 7:00 on ABC. The playoff starts Friday the 18th with Indiana at BYU, where the Big Ten champion is a road favorite and BYU is the first home dog this format has ever had. Alabama and Cincinnati in the Gasparilla Bowl that same afternoon. No NFL byes at all next week, and the first Saturday NFL games of the season - Seattle at Philadelphia and Chicago at Buffalo.",
+                  "url": "",
+                  "src": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
